@@ -40,11 +40,10 @@ const CheckOut = ({ cartItems = [] }) => {
     const result = await createOrder(payload);
     if (result.success) {
       Swal.fire(
-        "অর্ডার সম্পন্ন হলো",
-        "অর্ডার টি ৭ দিনের ভেতর আপনার কাছে পৌছে যাবে। ইমেইল চেক করুন।",
+        "Order Completed",
+        "Your order will be delivered within 7 days. Please check your email.",
         "success"
       );
-
       router.push("/");
     } else {
       Swal.fire("error", "Something Went wrong", "error");
@@ -159,10 +158,10 @@ const CheckOut = ({ cartItems = [] }) => {
               <div>
                 <p className="font-medium">{item.title}</p>
                 <p className="text-xs text-gray-500">
-                  Qty: {item.quantity} × ৳{item.price}
+                  Qty: {item.quantity} × ${item.price}
                 </p>
               </div>
-              <p className="font-semibold">৳{item.quantity * item.price}</p>
+              <p className="font-semibold">${item.quantity * item.price}</p>
             </div>
           ))}
 
@@ -170,7 +169,7 @@ const CheckOut = ({ cartItems = [] }) => {
 
           <div className="flex justify-between font-bold text-lg">
             <span>Total ({totalItems} items)</span>
-            <span>৳{totalPrice}</span>
+            <span>${totalPrice}</span>
           </div>
         </div>
       </div>

@@ -7,8 +7,7 @@ const Banner = () => {
     <div className="flex flex-col-reverse md:flex-row justify-between items-center">
       <div className="flex-1 space-y-5 text-center md:text-left">
         <h2 className={`text-6xl font-bold leading-20`}>
-          আপনার শিশুকে দিন একটি{" "}
-          <span className="text-primary">সুন্দর ভবিষ্যত</span>
+          Give your child a <span className="text-primary">beautiful future</span>
         </h2>
         <p className="">Buy Every toy with up to 15% Discount</p>
         <button className="btn btn-primary btn-outline">Expore Products</button>

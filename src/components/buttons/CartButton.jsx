@@ -21,13 +21,13 @@ const CartButton = ({ product }) => {
       if (result.success) {
         Swal.fire({
           title: "Added to Cart",
-          text: `${product.title} কার্টে যুক্ত করা হয়েছে`,
+          text: `${product.title} has been added to the cart`,
           icon: "success",
           showCancelButton: true,
           confirmButtonColor: "#3085d6",
           cancelButtonColor: "#d33",
-          cancelButtonText: "আরো কিনতে চাই",
-          confirmButtonText: "চেকআউট করুন",
+          cancelButtonText: "Want to buy more",
+          confirmButtonText: "Proceed to Checkout",
         }).then((res) => {
           if (res.isConfirmed) router.push("/cart");
         });

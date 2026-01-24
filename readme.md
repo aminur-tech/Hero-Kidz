@@ -1,74 +1,61 @@
-# Hero Kidzz - Project Assets
-<img src="public/assets/hero.png">
+# Hero Kidz
 
-## Overview
+Hero Kidz is a modern, single-vendor e-commerce web application built with Next.js. It is designed for selling children's products and toys online, providing a seamless shopping experience for users.
 
-Hero Kidzz is a small, single-vendor e-commerce web application designed for selling children's products. This repository contains all project assets including images, icons, and media files.
+## Live Demo
+[View the live site on Vercel](https://hero-kidz-six.vercel.app/)
 
-## Run the Code 
-### CLONE
-```bash
- git clone https://github.com/ferdouszihad/Hero-Kidzz-part-1.git
+## Features
+- User authentication (NextAuth.js with Google and credentials)
+- Product listing and details
+- Shopping cart and checkout
+- Order management
+- Responsive design for mobile and desktop
+- Email notifications for orders
+- Admin and user roles
 
-```
-### ENV
-set .env in root folder with following credentials
-```bash
-MONGODB_URI=MONGODB_URI=
-DBNAME=
-GOOGLE_CLIENT_ID=
-GOOGLE_CLIENT_SECRET=
-
-```
-
-### Install
-```bash
-npm install
-```
-
-### Run 
-```bash
-npm run dev
-```
-
-## DATA
-<a href="src/data/toys.json">HERE is the JSON DATA</a>
-
-
-
-## Colors
-
-```
- /* Brand */
-  --color-primary: oklch(65% 0.23 35);
-  --color-secondary: oklch(58% 0.18 30);
-  --color-accent: oklch(72% 0.20 55);
-
-  /* Base */
-  --color-base-100: oklch(100% 0 0);
-  --color-base-200: oklch(97% 0.01 95);
-  --color-base-300: oklch(92% 0.015 95);
-
-  /* Neutral */
-  --color-neutral: oklch(35% 0.01 260);
-  --color-neutral-content: oklch(96% 0 0);
-
-  /* Feedback */
-  --color-success: oklch(70% 0.17 145);
-  --color-error: oklch(62% 0.24 28);
-```
+## Tech Stack
+- **Framework:** Next.js (App Router)
+- **Database:** MongoDB
+- **Authentication:** NextAuth.js
+- **Styling:** Tailwind CSS
+- **Email:** Nodemailer
 
 ## Getting Started
 
-1. Clone the repository
-2. Extract assets to your project directory
-3. Reference images in your application
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/yourusername/hero-kidz.git
+   cd hero-kidz
+   ```
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+3. **Set up environment variables:**
+   - Create a `.env.local` file in the root directory.
+   - Add the following variables:
+     ```env
+     MONGODB_URI=your_mongodb_connection_string
+     DBNAME=your_db_name
+     NEXTAUTH_SECRET=your_nextauth_secret
+     GOOGLE_CLIENT_ID=your_google_client_id
+     GOOGLE_CLIENT_SECRET=your_google_client_secret
+     EMAIL_USER=your_email_address
+     EMAIL_PASS=your_email_password
+     ```
+4. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:3000](http://localhost:3000) to view the app.
 
-## Contributing
-
-Follow project guidelines when adding new assets.
+## Folder Structure
+- `src/app` - Next.js app directory (pages, layouts, API routes)
+- `src/components` - Reusable React components
+- `src/actions` - Server actions for authentication, cart, orders, etc.
+- `src/lib` - Utility libraries (DB, email, auth options)
+- `public/assets` - Static images and media
 
 ## License
-
-All assets are proprietary to Hero Kidzz.
-# Hero-Kidz-assets
+This project is for educational purposes. Please contact the author for commercial use.
