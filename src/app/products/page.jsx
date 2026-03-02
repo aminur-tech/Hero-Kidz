@@ -1,4 +1,5 @@
-import Products from "@/components/home/Products";
+
+import Products from "@/components/products/Products";
 import React from "react";
 
 export const metadata = {
