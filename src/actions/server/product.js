@@ -5,7 +5,8 @@ import { ObjectId } from "mongodb";
 
 export const getProducts = async () => {
   const products = await dbConnect(collections.PRODUCTS).find().toArray();
-  return products;
+  // Convert _id to string for all products
+  return products.map(product => ({ ...product, _id: product._id.toString() }));
 };
 
 export const getSingleProduct = async (id) => {

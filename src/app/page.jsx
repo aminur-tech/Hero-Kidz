@@ -1,24 +1,55 @@
 import Banner from "@/components/home/Banner";
+import BlogPreviewSection from "@/components/home/BlogPreviewSection";
 import FeatureProducts from "@/components/home/FeatureProducts";
-import Test from "@/components/Test";
-import { authOptions } from "@/lib/authOptions";
-import { Feature } from "framer-motion";
-import { getServerSession } from "next-auth";
-import Image from "next/image";
+import FlashSaleSection from "@/components/home/FlashSaleSection";
+import NewsletterSection from "@/components/home/NewsletterSection";
+import TestimonialsSection from "@/components/home/TestimonialsSection";
+import WhyChooseUs from "@/components/home/WhyChooseUs";
+import SmoothScroll from "@/components/SmoothScroll/SmoothScroll";
 
-export default async function Home() {
-  const session = await getServerSession(authOptions);
+
+export default function Home() {
   return (
-    <div>
-      {/* <Test></Test>
-      <p>{JSON.stringify(session)}</p> */}
+    <SmoothScroll>
+      <div className="overflow-hidden">
+
+      {/* Hero Banner */}
       <section>
-        <Banner></Banner>
+        <Banner />
       </section>
 
+
+      {/* Featured Products */}
       <section>
-       <FeatureProducts/>
+        <FeatureProducts />
       </section>
-    </div>
+
+      {/*Why Choose Us */}
+      <section>
+        <WhyChooseUs />
+      </section>
+
+      {/* Flash Sale Section */}
+      <section>
+        <FlashSaleSection />
+      </section>
+
+      {/*Testimonials Section */}
+      <section>
+        <TestimonialsSection />
+      </section>
+
+      {/* Blog Preview Section */}
+      <section>
+        <BlogPreviewSection />
+      </section>
+
+      {/*Newsletter Section */}
+      <section>
+        <NewsletterSection />
+      </section>
+
+      </div>
+    </SmoothScroll>
   );
 }
