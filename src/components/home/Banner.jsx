@@ -75,9 +75,9 @@ const Banner = () => {
                 Explore Products
               </Link>
               
-              <button className="px-8 py-4 rounded-2xl font-bold border-2 border-gray-200 dark:border-gray-800 text-gray-900 dark:text-white hover:bg-white/50 dark:hover:bg-gray-800 backdrop-blur-sm transition-all duration-300">
+              <Link href={"/products"} className="px-8 py-4 rounded-2xl font-bold border-2 border-gray-200 dark:border-gray-800 text-gray-900 dark:text-white hover:bg-white/50 dark:hover:bg-gray-800 backdrop-blur-sm transition-all duration-300">
                 View Gallery
-              </button>
+              </Link>
             </motion.div>
           </motion.div>
 
